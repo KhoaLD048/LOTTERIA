@@ -1,0 +1,382 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff6fa;
+}
+
+header {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 10px 30px;
+}
+
+
+.logo {
+    height: 48px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #e6002d;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.lang-btn, .download-btn {
+    background: #f8f8f8;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.download-btn {
+    background: #e6002d;
+    color: #fff;
+    font-weight: 600;
+}
+
+.icon {
+    font-size: 20px;
+    position: relative;
+}
+
+.badge {
+    background: #e6002d;
+    color: #fff;
+    border-radius: 50%;
+    font-size: 12px;
+    padding: 2px 6px;
+    position: absolute;
+    top: -8px;
+    right: -10px;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    background: #fff;
+    padding: 18px 0 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    padding: 6px 12px;
+    border-radius: 10px;
+    transition: background 0.2s;
+    border-radius: 10px;
+}
+
+.category img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 4px;
+    border-radius: 10px;
+}
+
+.category span {
+    font-size: 14px;
+    color: #333;
+}
+
+.category.selected, .category:hover {
+    
+    color: #e6002d;
+}
+
+main {
+    max-width: 1400px;
+    margin: 30px auto 0 auto;
+    padding: 0 30px;
+}
+
+.menu-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: flex-start;
+}
+
+.menu-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px #0001;
+    width: 260px;
+    padding: 18px 18px 14px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    transition: box-shadow 0.2s;
+}
+
+.menu-card:hover {
+    box-shadow: 0 4px 24px #e6002d22;
+}
+
+.menu-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.menu-card h3 {
+    margin: 0 0 6px 0;
+    font-size: 18px;
+    color: #0a2540;
+}
+
+.menu-card p {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.price .current {
+    color: #e6002d;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.price .old {
+    color: #aaa;
+    font-size: 14px;
+    text-decoration: line-through;
+}
+
+.card-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.card-actions input[type="number"] {
+    width: 36px;
+    padding: 2px 4px;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.card-actions button {
+    background: #ff4b6e;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    width: 32px;
+    height: 32px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.card-actions button:hover {
+    background: #e6002d;
+}
+
+.fav {
+    font-size: 20px;
+    color: #bbb;
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+.fav:hover {
+    color: #e6002d;
+}
+
+.mascot {
+    position: fixed;
+    right: 30px;
+    bottom: 20px;
+    z-index: 100;
+}
+footer.footer {
+  background-color: #ffeee9;
+  padding: 40px 20px 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.footer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Bên trái: logo + form */
+.footer-left {
+  flex: 1 1 250px;
+  text-align: center;
+}
+
+.footer-left img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.footer-left h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 12px 0;
+}
+
+.form-content {
+  display: inline-flex;
+  align-items: center;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  padding-right: 8px;
+}
+
+.form-control {
+  padding: 10px 12px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  width: 200px;
+}
+
+.btn-submit {
+  color: #e5002b;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 10px;
+  white-space: nowrap;
+}
+
+/* Bên phải: 3 cột menu */
+.footer-right {
+  flex: 2 1 600px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  text-align: left;
+}
+
+.footer-right div {
+  flex: 1 1 150px;
+  min-width: 120px;
+}
+
+.footer-right h3 {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.footer-right ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-right li {
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.footer-right a {
+  color: #333;
+  text-decoration: none;
+}
+
+.footer-right a:hover {
+  text-decoration: underline;
+}
+
+/* Logo Bộ Công Thương */
+.bct-logo img {
+  margin-top: 10px;
+  width: 120px;
+}
+
+/* Dòng bản quyền */
+.footer .copyright {
+  background-color: #ff9ea8;
+  text-align: center;
+  padding: 12px 10px;
+  font-size: 13px;
+  margin-top: 20px;
+  color: #333;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .footer .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-right {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-right div {
+    width: 100%;
+  }
+
+  .form-content {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .form-control {
+    width: 100%;
+    border-radius: 6px 6px 0 0;
+  }
+
+  .btn-submit {
+    width: 100%;
+    border-top: 1px solid #eee;
+    border-radius: 0 0 6px 6px;
+  }
+}
